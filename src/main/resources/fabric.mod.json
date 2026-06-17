@@ -10,7 +10,7 @@
 	"contact": {
 		"sources": "https://github.com/mcyouyou/MCAutoStop"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/autostop/icon.png",
 	"environment": "server",
 	"entrypoints": {

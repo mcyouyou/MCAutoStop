@@ -11,7 +11,7 @@
 ## Features
 
 - 🕒 **Auto-shutdown on idle** — Automatically performs a safe shutdown when no players are online past the configured delay
-- 📢 **Countdown broadcast** — Broadcasts remaining time to all online players before shutdown, with configurable intervals and per-second warnings in the final stage
+- 📢 **Console countdown output** — Outputs remaining time to console before shutdown, with configurable intervals and per-second output in the final stage
 - ⏱ **Custom delay** — Players can extend the idle delay via commands; OP players have a higher cap
 - 📋 **Status query** — Check online player count, idle state, and remaining time anytime
 - ⚙️ **TOML configuration** — All settings managed via `config/autostop.toml`, supports hot reload
@@ -42,7 +42,7 @@ Designed for Velocity proxy and lobby servers, works great with [mcsmbridge](htt
 1. After initialization, the mod creates a background thread that polls the server player list at the configured `check-interval-ms` interval
 2. When players are online, the "last active time" is continuously refreshed and extra delay is cleared
 3. When no players are online, it calculates whether idle time exceeds `idle-delay-seconds + extra delay`
-4. When remaining time drops below `final-warning-seconds`, the broadcast switches to per-second countdown
+4. When remaining time drops below `final-warning-seconds`, the console output switches to per-second countdown
 5. Once the idle threshold is reached, `ServerStopManager.shutdown()` safely stops the server
 
 > Extra delay is automatically cleared when a player joins the server, ensuring idle time is always calculated from scratch.

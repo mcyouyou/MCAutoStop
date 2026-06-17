@@ -1,0 +1,17 @@
+{
+  "mcautostop.command.delay.success": "已增加 %s 的空闲延迟（当前总计: %s，额外: %s）",
+  "mcautostop.command.delay.cleared": "附加延迟已清除。下次空闲将使用默认延迟。",
+  "mcautostop.command.delay.invalid": "无效的时间格式。请使用 30s、5m、2h、1d 等格式",
+  "mcautostop.command.delay.too_large": "延迟不能超过 24 小时。",
+  "mcautostop.command.status.header": "=== MCAutoStop 状态 ===",
+  "mcautostop.command.status.state": "状态: %s",
+  "mcautostop.command.status.players": "在线玩家: %d",
+  "mcautostop.command.status.total_delay": "总空闲延迟: %s",
+  "mcautostop.command.status.extra_delay": "额外延迟: %s",
+  "mcautostop.command.status.remaining": "距离关服还有: %s",
+  "mcautostop.command.reload.success": "配置文件已重新加载。",
+  "mcautostop.broadcast.shutdown": "服务器正在关闭: %s",
+  "mcautostop.broadcast.remaining": "服务器将在 %s 后关闭（如无玩家加入）",
+  "mcautostop.broadcast.final": "服务器将在 %s 后关闭...",
+  "mcautostop.log.shutdown": "服务器因空闲超时已关闭。"
+}

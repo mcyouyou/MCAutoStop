@@ -1,0 +1,17 @@
+{
+  "mcautostop.command.delay.success": "Added %s idle delay (current total: %s, extra: %s)",
+  "mcautostop.command.delay.cleared": "Extra delay cleared. Next idle will use default delay.",
+  "mcautostop.command.delay.invalid": "Invalid time format. Use e.g. 30s, 5m, 2h, 1d",
+  "mcautostop.command.delay.too_large": "Delay cannot exceed 24 hours.",
+  "mcautostop.command.status.header": "=== MCAutoStop Status ===",
+  "mcautostop.command.status.state": "State: %s",
+  "mcautostop.command.status.players": "Online players: %d",
+  "mcautostop.command.status.total_delay": "Total idle delay: %s",
+  "mcautostop.command.status.extra_delay": "Extra delay: %s",
+  "mcautostop.command.status.remaining": "Time until shutdown: %s",
+  "mcautostop.command.reload.success": "Configuration reloaded successfully.",
+  "mcautostop.broadcast.shutdown": "Server is shutting down: %s",
+  "mcautostop.broadcast.remaining": "Server will shut down in %s if no players join.",
+  "mcautostop.broadcast.final": "Server will shut down in %s...",
+  "mcautostop.log.shutdown": "Server stopped due to idle timeout."
+}
